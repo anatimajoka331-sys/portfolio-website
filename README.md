@@ -22,3 +22,7 @@ Personal portfolio website built with HTML5, CSS3, and JavaScript for the **Web 
 1. Clone the repository:
    ```bash
    git clone [https://github.com/anatimajoka331-sys/portfolio-website.git](https://github.com/anatimajoka331-sys/portfolio-website.git)
+## References & AI Usage
+- **AI Assistance:** Used Gemini to help draft the HTML5 structure, CSS3 responsive layout, JavaScript interactivity (navigation toggle, dark/light mode, project filter, and form validation), README template, and GitHub/NetBeans setup steps; reviewed, customized, and tested the code locally.
+- **External Resources:** Referenced MDN Web Docs / standard HTML5, CSS3, and JavaScript documentation, GitHub Docs for repository and GitHub Pages setup, and Apache NetBeans for local testing.
+-
